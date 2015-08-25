@@ -12,7 +12,7 @@
   (lambda ()
     (save-excursion
       (ignore-errors
-        (call-interactively #'evil-snipe-S))))
+        (call-interactively #'evil-snipe-s))))
   nil
   ((evil-snipe-enable-highlight)
     (evil-snipe-enable-incremental-highlight)))
